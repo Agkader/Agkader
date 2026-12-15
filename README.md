@@ -1,16 +1,17 @@
 # Hi, I'm Kader 👋
 
-**Master’s Student in Software Engineering (Cloud & AI)** at SUPINFO Lille, seeking a **Cloud / SRE / Solution Engineering Apprenticeship**.
+Master’s Student in Software Engineering
 
-I build automated cloud infrastructures and safe, human-in-the-loop AI agents for system operations.
+I design and prototype practical **AI agents**, **RAG workflows**, and **cloud-native architectures** that turn business and operational needs into working MVPs.
 
 ### What I'm Building
-* **Multi-Agent SRE Copilot:** Autonomous Kubernetes incident diagnosis using **Python, LangGraph & MCP** with RBAC and human approval.
-* **Cloud & CI/CD Automation:** Repeatable cloud environments and deployments with **Terraform, Docker, Kubernetes (GKE) & GitHub Actions**.
-* **Applied AI Pipelines:** Asynchronous **RAG** engines (FastAPI) and local Speech-to-Text edge integrations.
+* **Multi-Agent Systems & Copilots:** Autonomous agent workflows built with **Google ADK, Vertex AI, LangGraph, MCP & A2A**, featuring tool orchestration, RBAC, and human-in-the-loop guardrails.
+* **Applied AI & Rapid Prototyping:** Asynchronous **RAG** document-analysis pipelines (**Python, FastAPI**) and interactive Speech-to-Text applications (**Hugging Face, React**).
+* **Cloud & CI/CD Automation:** Repeatable cloud environments and deployments on **GCP & Azure** with **Terraform, Docker, Kubernetes (GKE) & GitHub Actions**.
 
 ### Core Stack
+* **AI & Agentic:** Google ADK, Vertex AI, LangGraph, MCP, A2A, RAG, Hugging Face
 * **Cloud & DevOps:** GCP, Microsoft Azure, Docker, Kubernetes, Terraform, GitHub Actions, Linux
-* **AI & Backend:** Python (FastAPI), LangGraph, MCP, RAG, Node.js, C#, React, SQL
+* **Development:** Python (FastAPI), Node.js, C#, React, SQL
 
 **Languages:** French (Native) · English (Fluent)
